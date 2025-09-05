@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Teachers Day - Binary Tribute</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body { 
+            background: linear-gradient(135deg, #2c3e50, #3498db);
+            color: #f39c12;
+            font-family: 'Courier New', monospace;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        .container {
+            max-width: 900px;
+            text-align: center;
+            padding: 40px 20px;
+            background: rgba(0,0,0,0.3);
+            border-radius: 20px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+        }
+        
+        h1 { 
+            font-size: 4em; 
+            margin-bottom: 30px;
+            text-shadow: 3px 3px 6px rgba(0,0,0,0.7);
+            animation: glow 2s ease-in-out infinite alternate;
+        }
+        
+        @keyframes glow {
+            from { text-shadow: 3px 3px 6px rgba(0,0,0,0.7); }
+            to { text-shadow: 3px 3px 20px rgba(243, 156, 18, 0.8); }
+        }
+        
+        .cake-section {
+            margin: 40px 0;
+        }
+        
+        .cake-title {
+            font-size: 1.8em;
+            margin-bottom: 20px;
+            color: #ecf0f1;
+        }
+        
+        .binary-display { 
+            font-size: 2.5em; 
+            line-height: 1.6;
+            background: rgba(0,0,0,0.5);
+            padding: 40px;
+            border-radius: 15px;
+            margin: 30px 0;
+            border: 3px solid #f39c12;
+            font-weight: bold;
+        }
+        
+        .conversion {
+            font-size: 1.4em;
+            margin: 30px 0;
+            background: rgba(52, 152, 219, 0.2);
+            padding: 20px;
+            border-radius: 10px;
+        }
+        
+        .message {
+            margin-top: 40px;
+            font-size: 1.3em;
+            line-height: 1.8;
+        }
+        
+        .tribute {
+            color: #ecf0f1;
+            font-style: italic;
+            margin-top: 20px;
+        }
+        
+        .domain-info {
+            margin-top: 30px;
+            font-size: 1.1em;
+            background: rgba(46, 204, 113, 0.2);
+            padding: 20px;
+            border-radius: 10px;
+            color: #2ecc71;
+        }
+        
+        .url-display {
+            margin-top: 20px;
+            font-size: 1.2em;
+            background: rgba(155, 89, 182, 0.2);
+            padding: 15px;
+            border-radius: 8px;
+            color: #9b59b6;
+            word-break: break-all;
+        }
+        
+        @media (max-width: 768px) {
+            h1 { font-size: 2.5em; }
+            .binary-display { font-size: 1.8em; padding: 20px; }
+            .container { margin: 20px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🎉 Happy Teachers Day! 🎉</h1>
+        
+        <div class="cake-section">
+            <div class="cake-title">From the Binary Cake 🎂</div>
+            
+            <div class="binary-display">
+                100&nbsp;&nbsp;&nbsp;10&nbsp;&nbsp;&nbsp;101<br>
+                100&nbsp;&nbsp;101&nbsp;&nbsp;110<br>
+                &nbsp;10&nbsp;&nbsp;&nbsp;&nbsp;00&nbsp;&nbsp;&nbsp;110<br>
+                111&nbsp;&nbsp;111&nbsp;&nbsp;000
+            </div>
+            
+            <div class="conversion">
+                <strong>Binary to Decimal Conversion:</strong><br><br>
+                100₂ = 4₁₀ &nbsp;|&nbsp; 10₂ = 2₁₀ &nbsp;|&nbsp; 101₂ = 5₁₀<br>
+                100₂ = 4₁₀ &nbsp;|&nbsp; 101₂ = 5₁₀ &nbsp;|&nbsp; 110₂ = 6₁₀<br>
+                10₂ = 2₁₀ &nbsp;|&nbsp; 00₂ = 0₁₀ &nbsp;|&nbsp; 110₂ = 6₁₀<br>
+                111₂ = 7₁₀ &nbsp;|&nbsp; 111₂ = 7₁₀ &nbsp;|&nbsp; 000₂ = 0₁₀
+            </div>
+        </div>
+        
+        <div class="message">
+            <strong>Thank you, Teachers! 👨‍🏫👩‍🏫</strong><br><br>
+            For teaching us the language of computers,<br>
+            For making complex concepts simple,<br>
+            For preparing us for the digital future!
+        </div>
+        
+        <div class="tribute">
+            <p>From binary code to life lessons,<br>
+            you help us decode the world around us! 💻📚✨</p>
+        </div>
+        
+        <div class="domain-info">
+            <strong>🌐 The Numbers in This Website's URL:</strong><br>
+            4-2-5-4-5-6-2-0-6-7-7-0<br>
+            <em>Decimal values from our binary cake celebration!</em>
+        </div>
+        
+        <div class="url-display">
+            <strong>🔗 Share this URL with your teachers:</strong><br>
+            <span id="current-url">Loading URL...</span>
+        </div>
+    </div>
+    
+    <script>
+        // Display the current URL
+        document.getElementById('current-url').textContent = window.location.href;
+    </script>
+</body>
+</html>
